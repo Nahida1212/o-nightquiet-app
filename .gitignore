@@ -1,0 +1,14 @@
+node_modules/
+target/
+.kotlin/
+.idea/
+*.so
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+.env
+.env.*
+android-env.ps1
+src-tauri/gen/schemas/
